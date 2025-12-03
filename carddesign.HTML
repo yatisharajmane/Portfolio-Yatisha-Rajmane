@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Design</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      body {
+        background: #3b6eef;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .logo {
+        height: 100%;
+        width: 100%;
+        /* background-color: pink; */
+      }
+
+      .card-page {
+        /* background-color: pink; */
+        width: 100%;
+        min-height: 100vh;
+        padding: 50px 30px 80px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .cardwrapper {
+        width: 100%;
+        max-width: 1200px;
+      }
+
+      .cardheader {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 30px;
+      }
+
+      .cardheaderpill {
+        background: #2f58cf;
+        padding: 20px 200px;
+        border-radius: 40px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .cardheaderpill h1 {
+        color: #fff;
+        font-size: 56px;
+        letter-spacing: 0.03em;
+      }
+
+      /* Main layout: left column (small cards) + right big card */
+      .card-layout {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 26px;
+        align-items: flex-start;
+        margin-left: 30px;
+      }
+
+      .left-column {
+        display: grid;
+        grid-template-rows: auto auto auto;
+        row-gap: 18px;
+      }
+
+      .small-card-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .small-card,
+      .big-card {
+        background: #2750c7;
+        border-radius: 26px;
+        padding: 12px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .small-card img,
+      .big-card img {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .caption-box {
+        background: #2f58cf;
+        border-radius: 20px;
+        padding: 12px 20px;
+        color: #ffffff;
+        font-size: 18px;
+        line-height: 1.4;
+        max-width: 370px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+      }
+
+      .big-card {
+        height: 600px;
+        width: 400px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="logo">
+      <img
+        src="../static/yr1.png"
+        alt="yatisharajmane"
+        height="140%"
+        width="15%"
+      />
+    </div>
+    <div class="card-page">
+      <div class="cardwrapper">
+        <!-- Title -->
+        <div class="cardheader">
+          <div class="cardheaderpill">
+            <h1>Card Design</h1>
+          </div>
+        </div>
+
+        <div class="card-layout">
+          <div class="left-column">
+            <div class="small-card-grid">
+              <div class="small-card">
+                <img
+                  src="../static/Screenshot 2025-11-30 at 11.03.08 PM.png"
+                  alt="Card 1"
+                />
+              </div>
+              <div class="small-card">
+                <img
+                  src="../static/Screenshot 2025-11-30 at 11.03.51 PM.png"
+                  alt="Card 2"
+                />
+              </div>
+              <div class="small-card">
+                <img src="../static/Final Final.png" alt="Card 3" />
+              </div>
+              <div class="small-card">
+                <img
+                  src="../static/Screenshot 2025-11-30 at 11.03.51 PM.png"
+                  alt="Card 4"
+                />
+              </div>
+            </div>
+
+            <div class="caption-box">
+              Typography Cards game created using Photoshop, Illustrator and
+              Procreate.
+            </div>
+          </div>
+
+          <div class="big-card">
+            <img
+              src="../static/Screenshot 2025-11-30 at 11.05.01 PM.png"
+              alt="Big Card"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
